@@ -1,0 +1,73 @@
+#skills{
+    overflow: hidden;
+    width: 100vw;
+    max-width: 65rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0 auto;
+    right: inherit;
+}
+.skillsTitle{
+    font-size: 3rem;
+    font-weight: 600;
+    padding-top: 3rem;
+    margin-bottom: 1.5rem;
+}
+.skillsDescription{
+    font-weight: 400;
+    font-size: 1.5rem;
+    max-width: 50rem;
+    padding: 0 2rem;
+    margin-bottom: 3rem
+}
+.skillsList{
+    list-style: none;
+   
+}
+.skillsNames{
+    font-size: 5rem;
+}
+.frontEndSkills{
+    background-color: rgb(50, 50, 50);
+    width: 80vw;
+    border-radius: 3rem;
+     margin-bottom:2rem;
+     padding: 1rem;
+}
+@media  screen and (max-width:1024px) and (min-width:768px) {
+    .skillsDescription{
+        font-size: 1.5vw;
+    }
+    .skillsNames{
+    font-size: 2.0rem;
+}
+}
+
+@media  screen and (max-width:500px) {
+    .skillsDescription{
+        font-size: 3vw;
+    }
+    .skillsNames{
+    font-size: 2.5rem;
+}
+.skillsTitle{
+    font-size: 2.5rem;
+}
+}
+@media screen and (max-width:425px) {
+    .skillsDescription{
+        font-size: 1.0vw;
+    }
+    .skillsNames{
+    font-size: 1.5rem;
+}
+.frontEndSkills{
+    font-size: 0.8rem;
+}
+.skillsTitle{
+    font-size: 1.5rem;
+}
+}

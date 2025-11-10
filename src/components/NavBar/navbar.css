@@ -1,0 +1,96 @@
+.navbar{
+    height: 5rem;
+    width: 100vw;
+    max-width: 70rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    position:sticky;
+    top: 0;
+    z-index: 3;
+    background-color: rgb(30, 30,30);
+}
+.icon-image{
+    object-fit: cover;
+    height: 3rem;
+    width: 4rem;
+}
+.desktopMenuList{
+    margin: 1rem;
+    cursor: pointer;
+}
+
+.desktopMenuList:hover{
+    color: yellow;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid yellow;
+}
+
+.desktopMenuButton{
+    background-color: white;
+    height: 3rem;
+    width: 12rem;
+    border-radius: 3rem;
+    display: flex;
+   align-items: center;
+   justify-content: center;
+   font-size: 1rem;
+   border: none;
+
+}
+.desktopContactIcon{
+    object-fit: cover;
+    height: 1.5rem;
+    width: 1rem;
+    margin: 1rem;
+}
+
+.active{
+    color: yellow;
+    border-bottom: 3px solid yellow;
+}
+.MobMenu{
+    color: yellow;
+    height: 3rem;
+    width: 3rem;
+}
+.navMenu{
+    position:absolute;
+    top: 4rem;
+    right: 2rem;
+    z-index: 2rem;
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem;
+    height: fit-content;
+    min-width: 15rem;
+    background: rgb(40,40,40);
+    border-radius: 0.5rem;
+}
+.MenuList{
+    color: white;
+    padding: 0.5rem 3rem;
+    margin: 0.5rem;
+    background: rgb(30,30,30);
+}
+.MobMenu{
+    display: none;
+    object-fit: cover;
+    height: 2.8rem;
+}
+
+@media screen and (max-width:720px) {
+    .MobMenu{
+    display:flex ;
+  
+    }
+    .disktopMenu{
+        display: none;
+    }
+    .desktopMenuButton{
+        display: none;
+    }
+
+}

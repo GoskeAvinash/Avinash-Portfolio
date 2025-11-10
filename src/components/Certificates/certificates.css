@@ -1,0 +1,93 @@
+#certificate{
+     overflow: hidden;
+    width: 100vw;
+    max-width: 65rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0 auto;
+    right: inherit;
+    height: 100vh;
+}
+.cer-head{
+     font-size: 3rem;
+    font-weight: 600;
+    padding-top: 3rem;
+    margin-bottom: 1.5rem;
+    margin-top: -10px;
+}
+.certificate-description{
+     font-weight: 200;
+    font-size: 1.5rem;
+    max-width: 70rem;
+    padding: 0 2rem;
+    margin-bottom: 3rem
+}
+.certificates-details{
+    text-align: left;
+     padding-left: 4rem;
+}
+.certifcate-name{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.links{
+    margin: 0 auto;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+.links:hover{
+    color: red;
+}
+.line{
+    width: 100vw;
+    height: 0.3rem;
+    margin: 1.5rem;
+}
+@media screen and (max-width:500px) {
+.certificate-description{
+     font-weight: 200;
+    font-size: 1.0rem;
+    margin: 0 auto;
+}
+.links{
+font-size: 1rem;
+}
+.certifcate-name{
+    font-size: 1.5rem;
+}
+.links{
+    margin: 0 auto;
+    font-size: 0.8rem;
+    
+}   
+}
+
+@media  screen and (max-width:840px) {
+    .certificate-description{
+        font-size: 2.7vw;
+    }
+}
+@media  screen and (max-width:1024px) and (min-width:768px) {
+    .cer-head{
+        font-size: 2.5rem;
+    }
+    .certifcate-name{
+        font-size: 1.5rem;
+    }
+    .certificate-description{
+        font-size: 1rem;
+    }
+    
+}
+@media screen and (max-width:425px) {
+    .cer-head{
+        font-size: 1.5rem;
+    }
+    .certifcate-name{
+        font-size: 1rem;   
+    }
+    
+}

@@ -1,0 +1,106 @@
+#projects{
+   overflow: hidden;
+    width: 100vw;
+    max-width: 65rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0 auto;
+    right: inherit;
+}
+.project-head{
+     font-size: 3rem;
+    font-weight: 600;
+    padding-top: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+.project-description{
+     font-weight: 200;
+    font-size: 1.5rem;
+    max-width: 70rem;
+    padding: 0 2rem;
+    margin-bottom: 2rem
+}
+.project-deatils{
+    text-align: left;
+    padding-right: 20px;
+}
+.project-technologies{
+    font-size: 1rem;
+    font-weight: 400;
+}
+.line{
+    width: 100vw;
+    height: 0.3rem;
+    margin: 3rem;
+}
+.technologies-names{
+    color:yellow;
+    font-size: 2rem;
+}
+.project-link{
+    cursor: pointer;
+font-size: 2rem;
+}
+
+.project-link:hover{
+    color: red;
+}
+
+@media  screen and (max-width:840px) {
+    .project-description{
+        font-size: 2.7vw;
+    }
+
+}
+
+@media  screen and (max-width:1024px) and (min-width:768px) {
+    .project-title{
+    font-size: 1.5rem;
+}
+.project-head{
+     font-size: 2.5rem;
+   
+}
+.project-description{
+    font-size: 1rem;
+}
+.project-technologies{
+    font-size:1rem;
+}
+.technologies-names{
+    font-size: 1.5rem;
+}
+.project-link{
+    font-size: 1rem;
+}
+.project-deatils{
+    padding-left: 40px;
+}
+.line{
+    max-width:80vw;
+    margin: -70px;
+}
+}
+
+@media screen and (max-width:426px) {
+     .project-title{
+    font-size: 1.5rem;
+}
+.line{
+    max-width: 80vw;
+}
+.project-deatils{
+    padding-left: 40px;
+}
+    
+.technologies-names{
+    font-size: 1rem;
+}
+.project-head{
+    font-size: 1.5rem;
+}
+}
