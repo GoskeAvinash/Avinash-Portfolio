@@ -9,7 +9,6 @@
     text-align: center;
     margin: 0 auto;
     right: inherit;
-    height: 100vh;
 }
 .cer-head{
      font-size: 3rem;
@@ -17,6 +16,7 @@
     padding-top: 3rem;
     margin-bottom: 1.5rem;
     margin-top: -10px;
+     color:#008080;
 }
 .certificate-description{
      font-weight: 200;
